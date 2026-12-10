@@ -1,0 +1,12 @@
+Copyright (c) 2026 Giacomo Battaglia. All rights reserved.
+
+Astrologer Studio v2 is proprietary software.
+
+A community open-source edition is planned for the future.
+The v1 codebase (Next.js, AGPLv3) remains available at:
+https://github.com/g-battaglia/AstrologerStudio
+
+The open-source libraries that power this project are available under
+their respective licenses:
+- Kerykeion: https://github.com/g-battaglia/kerykeion
+- libephemeris: https://github.com/g-battaglia/libephemeris

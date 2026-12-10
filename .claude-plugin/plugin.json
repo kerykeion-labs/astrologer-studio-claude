@@ -1,0 +1,14 @@
+{
+  "name": "astrologer-studio",
+  "displayName": "Astrologer Studio",
+  "version": "0.2.0",
+  "description": "Explore the current sky, calculate charts for your saved subjects, and revisit your Astrologer Studio library.",
+  "author": {
+    "name": "Giacomo Battaglia",
+    "url": "https://www.astrologerstudio.com"
+  },
+  "homepage": "https://www.astrologerstudio.com",
+  "license": "LicenseRef-Proprietary",
+  "icon": "./assets/studio.png",
+  "privacyPolicyUrl": "https://app.astrologerstudio.com/legal?tab=privacy"
+}

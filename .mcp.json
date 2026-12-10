@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "astrologer-studio": {
+      "type": "http",
+      "url": "https://api.astrologerstudio.com/api/v1/mcp"
+    }
+  }
+}
