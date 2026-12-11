@@ -8,7 +8,7 @@ Choose two people from your Studio library. Studio calculates their synastry, an
 
 [Download the Claude plugin](https://github.com/kerykeion-labs/astrologer-studio-claude/releases/latest/download/astrologer-studio-claude.zip) · [Explore Astrologer Studio](https://www.astrologerstudio.com)
 
-![Albert Einstein and Marie Curie in a two-ring synastry chart in Astrologer Studio](media/synastry.webp)
+![Albert Einstein and Marie Curie in a two-ring synastry chart in Astrologer Studio](https://raw.githubusercontent.com/kerykeion-labs/astrologer-studio-claude/v0.2.1/media/synastry.webp)
 
 *The synastry wheel in the Studio web app. Claude shows the calculated results and a link to the chart when available.*
 
