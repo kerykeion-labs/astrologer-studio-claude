@@ -1,30 +1,32 @@
-<img src="assets/studio.png" alt="Astrologer Studio monogram" width="56" height="56">
-
 # Astrologer Studio for Claude
 
-**“Which aspects connect these two birth charts?”**
+**Put two charts side by side and start asking questions.**
 
-Pick two people from your Studio library. Claude can ask Astrologer Studio for their synastry, identify which planet belongs to whom, and help you explore one aspect at a time. For a different kind of reading, start with a single natal chart, a week of transits, or the sky over your city today.
+> “Which aspect between these two charts is closest to exact?”
 
-![Astrologer Studio comparing Albert Einstein and Marie Curie in a two-ring synastry chart](media/synastry.webp)
+Choose two people from your Studio library. Studio calculates their synastry, and Claude can walk you through the closest contacts with each planet tied to its chart. Keep going with a natal placement, transits for a particular date, or the sky over your city tonight.
 
-*Einstein and Curie in the Studio web app. Claude receives the calculated results, and you can open the Studio view when a chart link is available.*
+[Download the Claude plugin](https://github.com/kerykeion-labs/astrologer-studio-claude/releases/latest/download/astrologer-studio-claude.zip) · [Explore Astrologer Studio](https://www.astrologerstudio.com)
 
-## Try it in Claude
+![Albert Einstein and Marie Curie in a two-ring synastry chart in Astrologer Studio](media/synastry.webp)
 
-1. [Download the Claude plugin ZIP](https://github.com/kerykeion-labs/astrologer-studio-claude/releases/latest/download/astrologer-studio-claude.zip).
-2. In Claude, open **Your plugins → Add → Upload plugin** and select the ZIP.
-3. Open **Astrologer Studio** on the plugin page. Under **Connectors**, connect Studio, sign in and choose the permissions you want to grant.
-4. Start a chat and ask “Show me the sky over Rome right now.” This works even if your Studio library is empty.
+*The synastry wheel in the Studio web app. Claude shows the calculated results and a link to the chart when available.*
 
-The ZIP includes the Studio connector and its reading guide. Your saved subjects, chart preferences and permissions come from your Studio account. You can review or revoke the connection in Studio Settings. [Claude plugin setup guide](https://claude.com/docs/plugins/build)
+## Ask your first question
 
-## Take the reading further
+- **Synastry** · “Compare Mira and Leo. Which planets make their closest aspect?”
+- **Natal chart** · “Open Mira’s chart. Which house contains Venus?”
+- **Transits** · “Which transits to Mira’s chart come closest to exact next month?”
+- **The sky now** · “Show me the Moon over Rome right now.” An empty Studio library is enough to get started.
 
-- **Compare two subjects** — “Compare Mira and Leo from my library. Start with their closest inter-chart aspect.”
-- **Stay with one subject** — “Open Mira’s natal chart. Which house contains Venus?”
-- **Change the timeframe** — “Which transits to Mira’s chart come closest to exact next month?”
+For library questions, use the names of your own saved subjects.
 
-Replace the example names with your own saved subjects. If two records match, Claude can ask you to choose before calculating. To keep a result, explicitly ask Claude to save it and give the chart a name.
+## Connect your Studio account
 
-[Astrologer Studio](https://www.astrologerstudio.com) · [Studio for ChatGPT](https://github.com/kerykeion-labs/astrologer-studio-chatgpt) · [Support](https://app.astrologerstudio.com/contact) · [Privacy](https://app.astrologerstudio.com/legal?tab=privacy) · [Terms](https://app.astrologerstudio.com/legal?tab=terms)
+1. Download the ZIP. In Claude, open **Your plugins → Add → Upload plugin** and select the file.
+2. On the **Astrologer Studio** plugin page, open **Connectors** and connect Studio.
+3. Sign in to Studio, choose which permissions to grant, and try one of the prompts in a new chat.
+
+The plugin includes the Studio connector and a guide for choosing calculations and reading their results. Manage or revoke access in Studio Settings. [Claude setup guide](https://claude.com/docs/plugins/build)
+
+[Studio for ChatGPT](https://github.com/kerykeion-labs/astrologer-studio-chatgpt) · [Support](https://app.astrologerstudio.com/contact) · [Privacy](https://app.astrologerstudio.com/legal?tab=privacy) · [Terms](https://app.astrologerstudio.com/legal?tab=terms)
