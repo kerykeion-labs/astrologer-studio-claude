@@ -1,8 +1,10 @@
 # Astrologer Studio for Claude
 
-Read your birth chart, compare two charts in synastry or follow a planet across your natal Moon. [Astrologer Studio](https://www.astrologerstudio.com) calculates the positions using your chart settings. Ask Claude to explain what you’re seeing, from a single placement to a year of transits.
+Read your birth chart, compare two charts in synastry or follow a planet across your natal Moon. Astrologer Studio calculates the positions using your chart settings. Ask Claude to explain what you’re seeing, from a single placement to a year of transits.
 
-**Find Astrologer Studio in Claude → Plugins** · [Plugin ZIP](https://github.com/kerykeion-labs/astrologer-studio-claude/releases/latest/download/astrologer-studio-claude.zip) · By Giacomo Battaglia
+**Find Astrologer Studio in Claude → Plugins** · By Giacomo Battaglia
+
+[Download the Claude plugin](https://github.com/kerykeion-labs/astrologer-studio-claude/releases/latest/download/astrologer-studio-claude.zip) · [Explore Astrologer Studio](https://www.astrologerstudio.com)
 
 **First time here?** Connect your Studio account and ask “Where is the Moon over Rome right now? Include the local time.” You don’t need a saved chart or a server address.
 
@@ -62,7 +64,7 @@ For transits, the closest point in the requested period may fall on the first or
 | Synastry, composite charts, transit timelines or returns | `subjects:read` and `charts:calculate:advanced` |
 | Open a saved calculation | `charts:read` |
 
-Claude sends calculation requests to the Astrologer Studio API. Reading or comparing charts doesn’t require write access or private notes. Saving a calculation requires `charts:write` and, for personal charts, `subjects:read`. You can manage or revoke access in Studio Settings.
+Claude sends calculation requests to the Astrologer Studio API. Reading or comparing charts doesn’t require write access or private notes. Saving a calculation requires `charts:write` and, for personal charts, `subjects:read`. You can manage or revoke access in Studio Settings. [Claude setup guide](https://claude.com/docs/plugins/build)
 
 Astrological interpretation is for entertainment. The calculated angles and dates aren’t predictions or a basis for decisions about people.
 

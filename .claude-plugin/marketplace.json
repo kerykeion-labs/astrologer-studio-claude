@@ -9,8 +9,7 @@
       "name": "astrologer-studio",
       "source": "./",
       "author": {
-        "name": "Giacomo Battaglia",
-        "url": "https://www.astrologerstudio.com"
+        "name": "Giacomo Battaglia"
       },
       "displayName": "Astrologer Studio",
       "description": "Read birth charts, compare two charts in synastry, follow transits, calculate solar and lunar returns, and explore the sky over your city. Connect your Astrologer Studio account using the included connector."
