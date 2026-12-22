@@ -12,7 +12,8 @@
         "name": "Giacomo Battaglia",
         "url": "https://www.astrologerstudio.com"
       },
-      "description": "Read natal charts, compare two people in synastry and follow transits with Astrologer Studio."
+      "displayName": "Astrologer Studio",
+      "description": "Read birth charts, compare two charts in synastry, follow transits, calculate solar and lunar returns, and explore the sky over your city. Connect your Astrologer Studio account using the included connector."
     }
   ]
 }

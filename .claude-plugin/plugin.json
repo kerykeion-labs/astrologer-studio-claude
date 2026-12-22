@@ -1,8 +1,8 @@
 {
   "name": "astrologer-studio",
   "displayName": "Astrologer Studio",
-  "version": "0.3.0",
-  "description": "Compare birth charts in synastry, follow transits and check the sky over your city with Astrologer Studio by Giacomo Battaglia.",
+  "version": "0.4.0",
+  "description": "Read your birth chart, compare two charts in synastry and track transits with Astrologer Studio. Ask which planets form the closest aspect, when the Moon changes signs or where your next solar return falls. Studio calculates the positions using your chart settings. Connect your Studio account to get started. The server address is already included, and you can explore the sky without a saved chart.",
   "icon": "./icon.png",
   "author": {
     "name": "Giacomo Battaglia",
@@ -14,6 +14,6 @@
   "supportUrl": "https://app.astrologerstudio.com/contact",
   "privacyPolicyUrl": "https://app.astrologerstudio.com/legal?tab=privacy",
   "termsOfServiceUrl": "https://app.astrologerstudio.com/legal?tab=terms",
-  "keywords": ["astrology", "natal charts", "synastry", "transits", "lunar phases"],
+  "keywords": ["astrology", "birth charts", "natal charts", "synastry", "transits", "solar returns", "lunar phases", "ephemeris"],
   "license": "LicenseRef-Proprietary"
 }
