@@ -1,12 +1,19 @@
 {
   "name": "astrologer-studio",
   "displayName": "Astrologer Studio",
-  "version": "0.2.2",
-  "description": "Explore the current sky, calculate charts for your saved subjects, and revisit your Astrologer Studio library.",
+  "version": "0.3.0",
+  "description": "Compare birth charts in synastry, follow transits and check the sky over your city with Astrologer Studio by Giacomo Battaglia.",
+  "icon": "./icon.png",
   "author": {
     "name": "Giacomo Battaglia",
     "url": "https://www.astrologerstudio.com"
   },
   "homepage": "https://www.astrologerstudio.com",
+  "repository": "https://github.com/kerykeion-labs/astrologer-studio-claude",
+  "documentationUrl": "https://github.com/kerykeion-labs/astrologer-studio-claude#readme",
+  "supportUrl": "https://app.astrologerstudio.com/contact",
+  "privacyPolicyUrl": "https://app.astrologerstudio.com/legal?tab=privacy",
+  "termsOfServiceUrl": "https://app.astrologerstudio.com/legal?tab=terms",
+  "keywords": ["astrology", "natal charts", "synastry", "transits", "lunar phases"],
   "license": "LicenseRef-Proprietary"
 }
