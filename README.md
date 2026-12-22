@@ -21,7 +21,7 @@ Read your birth chart, compare two charts in synastry or follow a planet across 
 
 Choose two saved subjects. Studio calculates their synastry. Ask Claude to rank the contacts by orb, identify whose planet is whose and explain one aspect at a time.
 
-![Albert Einstein and Marie Curie in a two-ring synastry chart in Astrologer Studio](media/synastry.webp)
+![Albert Einstein and Marie Curie in a two-ring synastry chart in Astrologer Studio](https://raw.githubusercontent.com/kerykeion-labs/astrologer-studio-claude/v0.4.0/media/synastry.webp)
 
 *The synastry wheel in the Studio web app. Claude shows the calculated results and a link to the chart when available.*
 

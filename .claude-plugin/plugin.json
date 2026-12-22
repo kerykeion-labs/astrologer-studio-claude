@@ -1,9 +1,9 @@
 {
   "name": "astrologer-studio",
   "displayName": "Astrologer Studio",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Read your birth chart, compare two charts in synastry and track transits with Astrologer Studio. Ask which planets form the closest aspect, when the Moon changes signs or where your next solar return falls. Studio calculates the positions using your chart settings. Connect your Studio account to get started. The server address is already included, and you can explore the sky without a saved chart.",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Giacomo Battaglia",
     "url": "https://www.astrologerstudio.com"
