@@ -9,7 +9,7 @@ Respond in the user's language. For an open-ended request, offer a concrete star
 
 ## Connect once
 
-- If tools are missing, direct the user to the plugin's **Connectors → astrologer-studio → Connect** or **Finish setup → Add…**. Claude may call this a custom connector. The bundled address is `https://api.astrologerstudio.com/api/v1/mcp`; no manual URL or API key is needed. In Claude Code use `/mcp`. Sign in through the Studio authorization page, never in chat.
+- If tools are missing, direct the user to the plugin's **Connectors → astrologer-studio → Connect** or **Finish setup → Add…**. Claude may call this a custom connector. The Studio address is already filled in. Don't ask the user to enter a URL or set up another connector. In Claude Code use the MCP menu. Sign in through the Studio authorization page, never in chat.
 - Tool discovery does not imply access. If requested and authorized, inspect `get_connection_profile` → `supported_tools`. Don't require profile access for a sky reading. On denial explain which permission is missing and offer a narrower alternative rather than retrying.
 - For a connection test with sky access, use `calculate_now_chart` without a personal record. Report the returned Moon sign, instant and Greenwich reference. Don't search the library just to test the connection.
 

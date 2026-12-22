@@ -2,9 +2,9 @@
 
 Read your birth chart, compare two charts in synastry or follow a planet across your natal Moon. [Astrologer Studio](https://www.astrologerstudio.com) calculates the positions using your chart settings. Ask Claude to explain what you’re seeing, from a single placement to a year of transits.
 
-[Open in Claude](https://claude.ai/plugins/id/3dc4e807-b4d2-4792-92dd-bc3235e4536f%40anthropic-plugin-directory) · [Connect your account](#connect-your-studio-account) · [Claude Code](#claude-code) · By [Giacomo Battaglia](https://github.com/g-battaglia)
+[Open in Claude](https://claude.ai/plugins/id/3dc4e807-b4d2-4792-92dd-bc3235e4536f%40anthropic-plugin-directory) · [Claude Code guide](https://code.claude.com/docs/en/plugins/install) · By [Giacomo Battaglia](https://github.com/g-battaglia)
 
-**First time here?** Connect your Studio account and ask “Where is the Moon over Rome right now? Include the local time.” You don’t need a saved chart, an API key or a server URL.
+**First time here?** Connect your Studio account and ask “Where is the Moon over Rome right now? Include the local time.” You don’t need a saved chart or a server address.
 
 ## Six ways to use Studio
 
@@ -43,22 +43,15 @@ For transits, the closest point in the requested period may fall on the first or
 
 1. Open [Astrologer Studio in Claude](https://claude.ai/plugins/id/3dc4e807-b4d2-4792-92dd-bc3235e4536f%40anthropic-plugin-directory) and choose **Add** if it isn’t installed. The plugin includes the connector and all six skills.
 2. Choose **Finish setup → Add…** or **Connect** beside `astrologer-studio`. If it already says **Connected**, skip to step 4.
-3. Claude may show **Add custom connector**. The plugin supplies `https://api.astrologerstudio.com/api/v1/mcp` automatically. Check the address, review the notice, then choose **Continue** if you agree. Sign in to Studio and authorize only the permissions you need. Don’t paste credentials into chat or add a second connector.
+3. Claude may show **Add custom connector**. The Studio server address is already filled in. Review the address and notice, then choose **Continue** if you agree. Sign in on Studio’s own page and authorize only the permissions you need. Don’t add a second connector.
 4. In a new chat, try “Show the Moon over Greenwich right now.” This checks sky access without reading saved subjects.
 
 **Not connected** means Claude still needs account authorization. It doesn’t mean the server address is missing. If the sign-in window doesn’t appear, allow pop-ups for Claude and retry **Connect**.
 
-For a manual install instead, select **Your plugins → Add → Upload plugin** and choose the [latest release ZIP](https://github.com/kerykeion-labs/astrologer-studio-claude/releases/latest/download/astrologer-studio-claude.zip) or the [current source ZIP](https://github.com/kerykeion-labs/astrologer-studio-claude/archive/refs/heads/main.zip). The source can be ahead of the Directory. Use one installation method to avoid duplicate skills.
+### Other ways to add the plugin
 
-### Claude Code
-
-If the plugin isn’t already available in Claude Code, run this inside a session (2.1.275 or later):
-
-```text
-/plugin install astrologer-studio --marketplace kerykeion-labs/astrologer-studio-claude
-```
-
-Use `/mcp` to check the connection and sign in when prompted. To try the unpacked plugin for a single session instead, run `claude --plugin-dir .` from its root directory.
+- **Claude Code:** follow the [official plugin guide](https://code.claude.com/docs/en/plugins/install) and choose Astrologer Studio from the Directory or the [Kerykeion Labs marketplace](https://github.com/kerykeion-labs/astrologer-studio-claude). Check the Studio connection in the MCP menu.
+- **Manual upload:** choose the plugin ZIP from the [latest release](https://github.com/kerykeion-labs/astrologer-studio-claude/releases/latest) under **Your plugins → Add → Upload plugin**. Use only one method to avoid duplicate skills.
 
 ## Which permissions do I need?
 
@@ -69,7 +62,7 @@ Use `/mcp` to check the connection and sign in when prompted. To try the unpacke
 | Synastry, composite charts, transit timelines or returns | `subjects:read` and `charts:calculate:advanced` |
 | Open a saved calculation | `charts:read` |
 
-Claude sends calculation requests to `api.astrologerstudio.com`. Reading or comparing charts doesn’t require write access or private notes. Saving a calculation requires `charts:write` and, for personal charts, `subjects:read`. You can manage or revoke access in Studio Settings.
+Claude sends calculation requests to the Astrologer Studio API. Reading or comparing charts doesn’t require write access or private notes. Saving a calculation requires `charts:write` and, for personal charts, `subjects:read`. You can manage or revoke access in Studio Settings.
 
 Astrological interpretation is for entertainment. The calculated angles and dates aren’t predictions or a basis for decisions about people.
 
